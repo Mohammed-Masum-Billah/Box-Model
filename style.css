@@ -138,7 +138,6 @@ header{
 }
 /* success end */
 /* feature start */
-.feature{}
 .f_content{
 	overflow: hidden;
 }
@@ -163,7 +162,6 @@ header{
 .yellow{
 	background-color: #FFF7E8;
 }
-.f_img{}
 .f_img img{
 	width: 100%;
 }
@@ -180,8 +178,6 @@ header{
 
 /* feature end */
 /* footer start */
-.footer{
-}
 .footer_text{
 	width: 100%;
 	background-color: #008AFF;
